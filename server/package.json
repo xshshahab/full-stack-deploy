@@ -1,0 +1,24 @@
+{
+  "name": "full-stack-server",
+  "version": "1.0.0",
+  "description": "This is full stack deploy ",
+  "keywords": [
+    "syphar-dev"
+  ],
+  "license": "ISC",
+  "author": "Syphar Dev",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
